@@ -21,7 +21,9 @@ concurrency:
 
 jobs:
   refresh-netlify:
-    if: github.event_name == 'schedule' && vars.XMIT_STAGING == 'true'
+    if: >-
+      vars.XMIT_STAGING == 'true' && github.ref == 'refs/heads/main' &&
+      (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && !inputs.verify_only))
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
