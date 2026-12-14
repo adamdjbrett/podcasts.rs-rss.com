@@ -1,5 +1,5 @@
 # Religious Studies Podcast Feeds
-[![Netlify Status](https://api.netlify.com/api/v1/badges/528714c2-80f7-49db-adfb-dc05ecedb5d3/deploy-status)](https://app.netlify.com/sites/rs-podcasts/deploys) [![Update site](https://github.com/adamdjbrett/podcasts.rs-rss.com/actions/workflows/scheduled_build.yml/badge.svg)](https://github.com/adamdjbrett/podcasts.rs-rss.com/actions/workflows/scheduled_build.yml)
+[![Netlify Status](https://api.netlify.com/api/v1/badges/528714c2-80f7-49db-adfb-dc05ecedb5d3/deploy-status)](https://app.netlify.com/sites/rs-podcasts/deploys) [![Deploy to xmit](https://github.com/adamdjbrett/podcasts.rs-rss.com/actions/workflows/scheduled_build.yml/badge.svg?branch=main)](https://github.com/adamdjbrett/podcasts.rs-rss.com/actions/workflows/scheduled_build.yml)
 
 ## Multiplicity - RSS Aggregator Starter Based On Eleventy
 
@@ -66,3 +66,5 @@ Contributions of the following kind are welcome:
 - feature suggestions / improvements of existing features
 
 Before contributing be sure to read [Code of Conduct](./CODE_OF_CONDUCT.md).
+
+Thanks to [xmit.co](https://xmit.co) for hosting.
